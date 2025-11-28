@@ -1,12 +1,10 @@
-import ArrayEx from "./ArrayEx"
 import Attendance from "./Attendance"
 
 function App() {
 
   return (
     <>
-      <h1>Welcome to React Application</h1>
-      <ArrayEx/>
+      <h1>Classroom Attendance App</h1>
       <Attendance/>
     </>
   )
